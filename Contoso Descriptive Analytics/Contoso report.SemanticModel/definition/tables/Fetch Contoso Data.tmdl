@@ -1,0 +1,66 @@
+table 'Fetch Contoso Data'
+	lineageTag: 59f43581-de33-4ac5-a994-52dc3d071e8a
+
+	column OrderKey
+		dataType: string
+		lineageTag: 7ef4defd-ce29-433b-9dce-284044adca42
+		summarizeBy: none
+		sourceColumn: OrderKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerKey
+		dataType: string
+		lineageTag: 137b655c-6765-4860-869d-461615486612
+		summarizeBy: none
+		sourceColumn: CustomerKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column StoreKey
+		dataType: string
+		lineageTag: 4b484a68-1497-4abe-9acf-e4413c79a60a
+		summarizeBy: none
+		sourceColumn: StoreKey
+
+		annotation SummarizationSetBy = Automatic
+
+	column OrderDate
+		dataType: string
+		lineageTag: 79cfd623-7c82-4e1c-9398-5fbb7d799fe3
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column DeliveryDate
+		dataType: string
+		lineageTag: 9ee2fd6f-d303-466a-8bd6-7cc84e3c0f4f
+		summarizeBy: none
+		sourceColumn: DeliveryDate
+
+		annotation SummarizationSetBy = Automatic
+
+	column CurrencyCode
+		dataType: string
+		lineageTag: afe85208-0e18-4622-88ac-51b9c7f6ece4
+		summarizeBy: none
+		sourceColumn: CurrencyCode
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Fetch Contoso Data' = m
+		mode: import
+		source =
+				let
+				  Source = PowerPlatform.Dataflows([]),
+				  #"Navigation 1" = Source{[Id = "Workspaces"]}[Data],
+				  #"Navigation 2" = #"Navigation 1"{[workspaceId = "a6f15748-9063-4927-be62-3485df490750"]}[Data],
+				  #"Navigation 3" = #"Navigation 2"{[dataflowId = "9643855c-0791-427b-92a9-9e735b3c8376"]}[Data],
+				  #"Removed other columns" = Table.SelectColumns(#"Navigation 3", {"Data"}),
+				  #"Expanded Data" = Table.ExpandTableColumn(#"Removed other columns", "Data", {"OrderKey", "CustomerKey", "StoreKey", "OrderDate", "DeliveryDate", "CurrencyCode"}, {"OrderKey", "CustomerKey", "StoreKey", "OrderDate", "DeliveryDate", "CurrencyCode"})
+				in
+				  #"Expanded Data"
+
+	annotation PBI_ResultType = Table
+

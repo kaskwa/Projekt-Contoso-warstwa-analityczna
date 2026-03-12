@@ -1,0 +1,42 @@
+{
+  "config": "{\"version\":\"5.70\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY26SU02\",\"version\":{\"visual\":\"2.6.0\",\"report\":\"3.1.0\",\"page\":\"2.3.0\"},\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY26SU02",
+            "path": "BaseThemes/CY26SU02.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "97c06aa7857c447b3021",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"6cfabcda3d0710b3a280\",\"layouts\":[{\"id\":0,\"position\":{\"x\":213.33333333333334,\"y\":0,\"z\":0,\"width\":768.3333333333334,\"height\":668.3333333333334}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Fetch Contoso Data.CustomerKey\"},{\"queryRef\":\"Fetch Contoso Data.OrderDate\"},{\"queryRef\":\"Fetch Contoso Data.StoreKey\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Fetch Contoso Data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"CustomerKey\"},\"Name\":\"Fetch Contoso Data.CustomerKey\",\"NativeReferenceName\":\"CustomerKey\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"OrderDate\"},\"Name\":\"Fetch Contoso Data.OrderDate\",\"NativeReferenceName\":\"OrderDate\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"StoreKey\"},\"Name\":\"Fetch Contoso Data.StoreKey\",\"NativeReferenceName\":\"StoreKey\"}]},\"drillFilterOtherVisuals\":true}}",
+          "filters": "[]",
+          "height": 668.33,
+          "width": 768.33,
+          "x": 213.33,
+          "y": 0.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

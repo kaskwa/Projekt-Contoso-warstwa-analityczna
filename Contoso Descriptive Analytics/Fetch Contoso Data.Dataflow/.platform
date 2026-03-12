@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Dataflow",
+    "displayName": "Fetch Contoso Data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5b3c8376-9e73-92a9-427b-07919643855c"
+  }
+}

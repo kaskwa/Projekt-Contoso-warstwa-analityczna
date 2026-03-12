@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Contoso sales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8cdc3868-61ea-849f-49df-72482124acad"
+  }
+}

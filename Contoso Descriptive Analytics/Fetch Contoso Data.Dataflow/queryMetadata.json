@@ -1,0 +1,22 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Fetch Contoso Data",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "dev_orders_test": {
+      "queryId": "93e8dead-9b85-4e60-a80b-02bce50fdaaa",
+      "queryName": "dev_orders_test"
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"bd73ccd5-6efd-4ea1-8388-08b6b9fd58aa\",\"DatasourceId\":\"10af2167-0e6a-44e2-a83d-888813a8913c\"}"
+    }
+  ]
+}
